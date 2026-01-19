@@ -1,0 +1,23 @@
+{
+  "project_name": "promptcommit",
+  "version": "0.1.0",
+  "prompts_dir": "./prompts",
+  "envs": [
+    "development",
+    "production"
+  ],
+  "targets": {
+    "openai": {
+      "enabled": true,
+      "default_model": "gpt-4o"
+    },
+    "anthropic": {
+      "enabled": false,
+      "default_model": "claude-3-5-sonnet-20240620"
+    }
+  },
+  "remote": {
+    "sync_url": "",
+    "project_id": ""
+  }
+}

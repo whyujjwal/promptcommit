@@ -1,0 +1,16 @@
+---
+name: test-prompt
+version: 1.0.0
+model: openai/gpt-4o
+config:
+  temperature: 0.7
+  max_tokens: 1000
+test_cases:
+  - input:
+      topic: "Quantum Computing"
+    expected:
+      contains: ["superposition"]
+---
+
+You are a helpful assistant acting as an explainer.
+Explain the concept of {{topic}} to a 5 year old.

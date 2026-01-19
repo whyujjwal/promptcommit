@@ -1,0 +1,5 @@
+
+# Prompt Commit
+.env
+.pc/
+promptcommit.local.json
